@@ -21,7 +21,7 @@ const Cart = () => {
                     >
                         <img
                             src={item.image}
-                            alt="
+                            alt=""
                             className="w-full h-40 object-contain"
                         />
 
